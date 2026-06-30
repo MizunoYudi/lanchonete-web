@@ -1,0 +1,87 @@
+.troca-container {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+.troca-container h2 {
+    margin: 0 0 16px;
+}
+
+.troca-atual {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    padding: 12px;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}
+
+.troca-atual span {
+    font-size: 12px;
+    color: #666;
+}
+
+.troca-atual strong {
+    font-size: 16px;
+}
+
+.troca-form-group {
+    margin-bottom: 16px;
+}
+
+.troca-form-group select {
+    width: 100%;
+}
+
+.troca-detalhes {
+    margin: 12px 0;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: #f7f7f7;
+    border: 1px solid #e3e3e3;
+}
+
+.troca-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 0;
+    font-size: 14px;
+}
+
+.troca-info span {
+    color: #666;
+}
+
+.troca-erro {
+    color: #d32f2f;
+    margin-bottom: 16px;
+}
+
+.troca-button {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.troca-vazio {
+    color: #666;
+    padding: 16px;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}
+
+.troca-resultado {
+    padding: 16px;
+    background-color: #e8f5e9;
+    border-radius: 4px;
+}
+
+.troca-resultado h3 {
+    margin: 0 0 12px;
+    font-size: 16px;
+    color: #2e7d32;
+}

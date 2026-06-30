@@ -1,0 +1,61 @@
+.credito-container {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+.credito-container h2 {
+    margin: 0 0 16px;
+}
+
+.credito-saldo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    padding: 12px;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}
+
+.credito-saldo span {
+    font-size: 12px;
+    color: #666;
+}
+
+.credito-saldo strong {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.credito-form-group {
+    margin-bottom: 16px;
+}
+
+.credito-form-group select {
+    width: 100%;
+}
+
+.credito-erro {
+    color: #d32f2f;
+    margin-bottom: 16px;
+}
+
+.credito-button {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.credito-resultado {
+    padding: 16px;
+    background-color: #e8f5e9;
+    border-radius: 4px;
+}
+
+.credito-resultado h3 {
+    margin: 0 0 12px;
+    font-size: 16px;
+    color: #2e7d32;
+}

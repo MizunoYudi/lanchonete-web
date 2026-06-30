@@ -1,0 +1,79 @@
+.login-container {
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.login-card {
+    background: white;
+    padding: 28px;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.login-card h1 {
+    margin: 0 0 20px;
+    font-size: 24px;
+    text-align: center;
+}
+
+.login-tabs {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.login-tabs button {
+    flex: 1;
+    background-color: #ddd;
+    color: #333;
+}
+
+.login-tabs button.ativo {
+    background-color: #333;
+    color: white;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.login-erro {
+    color: #d32f2f;
+    font-size: 14px;
+    margin: 0 0 12px;
+}
+
+.login-button {
+    width: 100%;
+}
+
+.admin-access-button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #666;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.admin-access-button:hover {
+    background: #777;
+}
+
+.admin-access-button:active {
+    background: #555;
+}

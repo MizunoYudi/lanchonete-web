@@ -1,0 +1,16 @@
+.admin-panel {
+    width: 100%;
+}
+
+.admin-nav {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    gap: 8px;
+    padding-bottom: 16px;
+}
+
+.admin-main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
